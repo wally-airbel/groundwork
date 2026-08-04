@@ -1,0 +1,27 @@
+# Secrets. Never commit these.
+.env
+.env.*
+!.env.example
+client_secret_*.json
+*.pem
+*credentials*.json
+
+# Personal settings that should not be shared
+.claude/settings.local.json
+CLAUDE.local.md
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Dependencies, if you ever end up with any
+node_modules/
+__pycache__/
+.venv/
+venv/
